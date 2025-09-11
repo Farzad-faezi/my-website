@@ -1,0 +1,97 @@
+.h2nav{
+    text-align: center;
+    padding-top: 20px;
+    color: white;
+    letter-spacing: 7px;
+}
+.title{
+    padding-bottom: 30px;
+    color: white;
+}
+.dec{
+    color: white;
+    line-height: 1.5rem;
+    text-align: justify;
+}
+.buttonheader{
+    font-size: 20px;
+    border: 1px solid white;
+    padding: 10px;
+    margin: 24px 0;
+    border-radius: 10px;
+}
+.h2peo{
+   text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.bod{
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.5s;
+}
+.bod:hover{
+    transform: scale(1.05);
+}
+.button:hover {
+    background-color: white;
+    color: black;
+    transition: all 0.5s;
+}
+.h2bod{
+   text-align: center;
+   padding-top: 10px; 
+}
+.h4bod{
+   padding-top: 10px;
+   text-align: center; 
+}
+.pbod{
+    text-align: justify;
+    line-height:1.2rem;
+    padding: 13px 16px;
+}
+.content{
+    box-shadow: rgba(0, 0, 0, 0.35) 0 5px 15px;
+    transition: all 0.5s;
+}
+.content:hover{
+    transform: scale(1.05);
+}
+.pcontent{
+  padding: 20px 10px; 
+    white-space: nowrap;
+}
+.cardfooter{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 10px;
+    align-items: center;
+}
+.cardfooter button{
+    padding: 10px;
+    background-color: #a3a3da;
+    border-radius: 10px;
+    border: none;
+    transition: all 0.5s;
+    font-size: 15px;
+}
+.cardfooter button:hover{
+   background-color: aliceblue;
+}
+hr{
+    border: none;
+    background-color: #eed8d8;
+    height: 1px;
+}
+.footer{
+    background-color: #906b6b;
+}
+.h2pic{
+    padding: 10px 0;
+}
+.ppic{
+    padding-bottom: 10px;
+    line-height: 1.5rem;
+}
